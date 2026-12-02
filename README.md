@@ -2,6 +2,8 @@
 
 A Discord bot that responds by using an AI to generate its replies.
 
+**NOTE: This repo has been superceded by repo `disclaude`. Make no changes to this repo.**
+
 Usage: `disbot [ --think ] [ --search ]`
 
 - `--think`: Use Claude's extended thinking when generating responses.
